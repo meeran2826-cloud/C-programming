@@ -8,7 +8,7 @@ int main(){
 
        // if(temperature<=0 || temperature >=50){  
             // the code works when any one of the condition should be true so that the first line exceutes,
-    if(!isSunny==true){
+    if(!isSunny==true){  // indicates false info --- reverse  the condition.
         printf("Today is sunny!!"); 
 
     }
