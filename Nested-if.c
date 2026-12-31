@@ -4,7 +4,7 @@
 int main(){
     float price=50.00;
     bool isStudent=true;
-    bool isSenior=false;
+    bool isSenior=true;
     
     if(isStudent){
         if (isSenior){
